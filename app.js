@@ -1,4 +1,4 @@
-const titleProject = 405;
+const titleProject = Разработка лендинга;
 console.log(typeof titleProject);
 
 const screensValue = ("шаблонные, с уникальным дизайном, с анимациями");
